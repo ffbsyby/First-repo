@@ -52,7 +52,18 @@
     <section id="contact" class="card">
       <h2>联系</h2>
       <p>邮箱：<a href="mailto:yxzyffbsyby2010@163.com">yxzyffbsyby2010@163.com</a></p>
-      <p>QQ：<a href="http://wpa.qq.com/msgrd?v=3&uin=122零999五四&site=qq&menu=yes" target="_blank" rel="noopener">你的QQ号</a></p>
+      <p>QQ：<span id="qq"></span></p>
+<script>
+  var a=[1,2,2], b=[9,9,9], c=[5,4];
+  var num = a.join('') + b.join('') + c.join('');
+  var span = document.getElementById('qq');
+  span.innerText = num;
+  // 点击时再生成聊天链接，爬虫抓不到 href
+  span.style.cursor = 'pointer';
+  span.onclick = function(){
+    window.open('http://wpa.qq.com/msgrd?v=3&uin='+num+'&site=qq&menu=yes', '_blank');
+  };
+</script>
     </section>
   </main>
 
