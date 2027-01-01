@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>个人主页 | My Personal Site</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">你好，我是 <span class="accent">YBY</span></h1>
+      <p class="site-subtitle">一个简洁的个人网站 · 部署在 GitHub Pages</p>
+      <nav class="site-nav">
+        <a href="#about">关于</a>
+        <a href="#downloads">下载</a>
+        <a href="#upload">上传</a>
+        <a href="#contact">联系</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="card">
+      <h2>关于我</h2>
+      <p>这里是一段简短的自我介绍。你可以根据需要修改文字、图片与链接。本站为纯静态站点，无构建工具，可直接部署到 GitHub Pages。</p>
+    </section>
+
+    <section id="downloads" class="card">
+      <h2>文件下载</h2>
+      <p class="hint">点击下方链接下载示例文件。</p>
+      <ul class="download-list">
+        <li>
+          <a href="assets/sample.txt" download>sample.txt</a>
+          <span class="file-meta">文本文件 · 示例</span>
+        </li>
+      </ul>
+      <p class="hint small">如需添加更多文件，将文件放入 <code>assets/</code> 目录并在本列表中新增链接。</p>
+    </section>
+
+    <section id="upload" class="card">
+      <h2>文件上传（演示）</h2>
+      <p class="hint">本站为纯静态、无后端，上传仅做前端演示，文件不会被保存。前端限制单个文件大小不超过 <strong>5 MB</strong>。</p>
+      <div class="upload-box" id="uploadBox">
+        <input type="file" id="fileInput" multiple hidden />
+        <button type="button" id="pickBtn" class="btn">选择文件</button>
+        <p class="drop-text">或拖拽文件到此区域</p>
+      </div>
+      <ul class="upload-list" id="uploadList"></ul>
+      <p class="status" id="uploadStatus"></p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>联系</h2>
+      <p>邮箱：<a href="mailto:hello@example.com">hello@example.com</a></p>
+      <p>GitHub：<a href="https://github.com/" target="_blank" rel="noopener">github.com</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2027 YBY · Built with plain HTML/CSS/JS</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
